@@ -1,0 +1,18 @@
+[workspace]
+resolver = "2"
+
+members = [
+    "crates/sentinel-common",
+    "crates/sentinel-core",
+    "crates/sentinel-agent",
+    "crates/sentinel-api",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+repository = "https://github.com/matf-cybersec/sentinelwatch"
+
+[workspace.dependencies]
+serde = { version = "1", features = ["derive"] }
